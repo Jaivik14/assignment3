@@ -1,0 +1,10 @@
+read_verilog fulladder1.v
+
+hierarchy -top full_adder
+
+proc
+opt
+techmap
+opt
+
+write_verilog full_adder_netlist.v
